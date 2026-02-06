@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Desart Footer Style</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    body {
+      margin: 0;
+      background-color: #0e0e0e;
+      font-family: 'Poppins', sans-serif;
+      color: #ccc;
+    }
+
+    /* Navbar */
+    .navbar4 {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    height: 50px;
+      margin-left: 20%;
+    }
+.text5{
+  border-bottom: 1px solid rgb(73, 73, 73);
+}
+    .navbar4 a {
+      color: #ccc;
+      text-decoration: none;
+      margin: 0 20px;
+      font-size: 14px;
+    
+      transition: 0.3s;
+    }
+
+    .navbar4 a:hover,
+    .navbar4 a.active {
+      color: #f44336;
+    }
+
+    /* Footer Section */
+    .footer {
+      background-color: #0e0e0e;
+      padding: 50px 10%;
+      background-image: url('./map-bg\ \(1\).svg'); /* Add world map pattern */
+      background-size: cover;
+      background-position: center;
+    }
+
+    .footer-logo img {
+     width: 120px;
+     height: 30px;
+    position: absolute;
+    margin-top: 21px;
+    margin-left: 130px;
+    
+    }
+
+    .footer-container {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      margin-top: 40px;
+    }
+
+    .footer-column {
+      width: 30%;
+      min-width: 250px;
+    }
+
+    .footer-column h3 {
+      color: #fff;
+      font-size: 16px;
+      margin-bottom: 15px;
+    }
+
+    .footer-column p, .footer-column a {
+      font-size: 14px;
+      line-height: 1.6;
+      color: #999;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .footer-column a:hover {
+      color: #f44336;
+    }
+
+    .social-icons {
+      margin-top: 20px;
+    }
+
+    .social-icons a {
+      color: #ccc;
+      background: #1a1a1a;
+      margin-right: 8px;
+      padding: 8px 10px;
+      border-radius: 3px;
+      display: inline-block;
+      transition: 0.3s;
+    }
+
+    .social-icons a:hover {
+      background-color: #f44336;
+      color: #fff;
+    }
+
+    /* Contact Icons */
+    .contact-info i {
+      color: #f44336;
+      margin-right: 10px;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid #222;
+      padding: 20px 10%;
+      font-size: 12px;
+      display: flex;
+      justify-content: space-between;
+      color: #999;
+    }
+
+    .footer-bottom a {
+      color: #999;
+      margin-left: 15px;
+      text-decoration: none;
+    }
+
+    .footer-bottom a:hover {
+      color: #f44336;
+    }
+
+    @media (max-width: 768px) {
+      .footer-container {
+        flex-direction: column;
+      }
+      .footer-column {
+        width: 100%;
+        margin-bottom: 30px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+    <div class="footer-logo">
+      <img src="./logo-footer.png">
+    </div>
+  <div class="navbar4">
+    <a href="#" class="active">Home</a>
+    <a href="#">About</a>
+    <a href="#">Services</a>
+    <a href="#">Portfolio</a>
+    <a href="#">Blog</a>
+    <a href="#">Contacts</a>
+  </div>
+<div class="text5"></div>
+  <!-- Footer -->
+  <footer class="footer">
+   
+
+    <div class="footer-container">
+      <div class="footer-column">
+        <h3>About</h3>
+        <p>We’ve got a lot of awards for our work and develop applications that became popular in the world. We try not to miss important details in each area.</p>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-pinterest-p"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-column">
+        <h3>Services</h3>
+        <a href="#">Brand Identity</a><br>
+        <a href="#">Marketing Strategy</a><br>
+        <a href="#">App Development</a><br>
+        <a href="#">eCommerce</a><br>
+        <a href="#">Landing Pages</a>
+      </div>
+
+      <div class="footer-column contact-info">
+        <h3>Contact Us</h3>
+        <p><i class="fa fa-location-dot"></i> 694-762 Dekalb Ave, Brooklyn, NY 11216 USA</p>
+        <p><i class="fa fa-phone"></i> +1 6548 96 21</p>
+        <p><i class="fa fa-envelope"></i> info@sitename.com</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="footer-bottom">
+    <p>© Copyright 2019 George_Fx</p>
+    <div>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms and Conditions</a>
+    </div>
+  </div>
+
+</body>
+</html>
